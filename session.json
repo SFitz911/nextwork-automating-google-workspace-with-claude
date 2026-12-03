@@ -1,0 +1,37 @@
+{
+ "title": "Morning plan for a bakery ops coordinator (local stand-in)",
+ "out": "docs/transcript.md",
+ "steps": [
+  {
+   "heading": "Only the inbox to go on"
+  },
+  {
+   "say": "Made-up inbox for Jordan Reyes (ops coordinator at a small bakery chain):\n1. From Dana (owner): \"Need the flour supplier comparison before Friday's call.\"\n2. From Payroll: \"Timesheets for the Elm St store are missing two shifts.\"\n3. From Marco (Elm St manager): \"Walk-in fridge is making a noise again, can someone call the repair guy?\"\n4. Newsletter: \"10 tips for spring menus\"\n5. From Lee (accountant): \"Q2 receipts folder is half empty, please upload by the 20th.\"\n6. From a customer: \"Can I order 40 mini tarts for a wedding on June 8?\"\n\nUsing just these emails, give me tomorrow's top three jobs and say what you would still need to know."
+  },
+  {
+   "heading": "Adding the calendar, notes and task list"
+  },
+  {
+   "say": "Here is the rest. Calendar: 9:00 supplier call with Dana, 13:00 dentist (out until 14:30). Meeting notes from Monday: fridge repair was promised for this week; supplier comparison must include delivery days. Task list: supplier sheet - me - half done - Thu; timesheet fix - payroll - waiting on me - Wed; receipts upload - me - not started - 20th."
+  },
+  {
+   "say": "Now rebuild tomorrow as a timed plan: priorities, a schedule around my meetings, and risks. After each item write which source it came from (inbox, calendar, notes, tasks)."
+  },
+  {
+   "say": "Check that plan against the four sources again and list anything you got wrong or left out."
+  },
+  {
+   "heading": "Two documents to keep"
+  },
+  {
+   "say": "Write it out as two plain-text files I can paste into documents: 'Daily brief' (priorities, schedule, risks) and 'Action list' (task, owner, due, status)."
+  },
+  {
+   "heading": "A late change"
+  },
+  {
+   "say": "Update: the supplier call moved to 11:00 and Marco says the fridge guy is booked for Thursday. Change both files in place, no duplicate rows, and show only the lines that changed."
+  }
+ ],
+ "note": "A local chat app on my own Ollama model stands in for the vendor product named in the title. Every prompt, name and dataset here is mine and fictional; the vendor connectors, schedules and live web search are not reproduced, so this is a partial run."
+}
